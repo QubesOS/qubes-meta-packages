@@ -122,6 +122,7 @@ make -C repos install-vm-%{local_dist_name} install-keys DESTDIR=$RPM_BUILD_ROOT
 %files -n qubes-repo-devel
 %config(noreplace) /etc/yum.repos.d/qubes-devel-vm.repo
 /etc/pki/rpm-gpg/RPM-GPG-KEY-qubes-devel-fedora
+/etc/pki/rpm-gpg/RPM-GPG-KEY-qubes-devel-unstable
 
 %files -n qubes-vm-dependencies
 

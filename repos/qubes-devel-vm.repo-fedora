@@ -7,3 +7,13 @@ enabled = 1
 metadata_expire = 6h
 gpgcheck = 1
 gpgkey = file:///etc/pki/rpm-gpg/RPM-GPG-KEY-qubes-devel-fedora
+
+[qubes-devel-vm-unstable]
+name = Qubes VM Repository (unstable)
+#baseurl = https://yum.qubes-os.org/devel/unstable/vm/fc$releasever
+metalink = https://yum.qubes-os.org/devel/unstable/vm/fc$releasever/repodata/repomd.xml.metalink
+skip_if_unavailable=False
+enabled = 0
+metadata_expire = 6h
+gpgcheck = 1
+gpgkey = file:///etc/pki/rpm-gpg/RPM-GPG-KEY-qubes-devel-unstable

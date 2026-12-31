@@ -3,3 +3,9 @@ URIs: https://deb.qubes-os.org/devel/vm
 Suites: @DIST@-testing
 Components: main
 Signed-By: /usr/share/keyrings/qubes-devel-debian.pgp
+
+Types: deb deb-src
+URIs: https://deb.qubes-os.org/devel/vm
+Suites: @DIST@-unstable
+Components: main
+Signed-By: /usr/share/keyrings/qubes-devel-unstable.pgp

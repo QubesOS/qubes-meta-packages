@@ -36,6 +36,9 @@ install-vm-debian:
 	gpg --dearmor --output \
 		$(DESTDIR)/usr/share/keyrings/qubes-devel-ubuntu.pgp \
 		qubes-devel-ubuntu.asc
+	gpg --dearmor --output \
+		$(DESTDIR)/usr/share/keyrings/qubes-devel-unstable.pgp \
+		qubes-devel-unstable.asc
 
 install-keys:
 	install -m 0644 qubes-master-key.asc 3mdeb-master-key.asc $(DESTDIR)/usr/share/qubes/keys
@@ -58,3 +61,4 @@ install-vm-fedora:
 	install -d $(DESTDIR)/etc/pki/rpm-gpg/
 	install -m 0644 qubesos-contrib-release-devel-fedora.asc $(DESTDIR)/etc/pki/rpm-gpg/RPM-GPG-KEY-qubes-devel-contrib-fedora
 	install -m 0644 qubes-devel-fedora.asc $(DESTDIR)/etc/pki/rpm-gpg/RPM-GPG-KEY-qubes-devel-fedora
+	install -m 0644 qubes-devel-unstable.asc $(DESTDIR)/etc/pki/rpm-gpg/RPM-GPG-KEY-qubes-devel-unstable
